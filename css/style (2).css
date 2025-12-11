@@ -1,0 +1,266 @@
+@import url("https://fonts.googleapis.com/css2?family=Electrolize&display=swap");
+@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700');
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background-color: #f5f5f5;
+font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+background-color: #1b273a;
+color: white;
+position: sticky;
+top: 0;
+z-index: 100;
+border-bottom: 2px solid rgba(255, 255, 255, 0.06);
+border-radius: 20px;
+text-decoration: none;
+}
+.menu-container .menu-list .menu-list-item a {
+    color: white; /* İstediğin renk, örnek: siyah */
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+  }
+.navbar a:visited{
+    color: white;
+}
+
+.navbar-wrapper {
+display: flex;
+justify-content: space-between;
+align-items: center;
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+height: 80px;
+}
+
+.menu-list {
+display: flex;
+list-style: none;
+column-gap: 30px;
+}
+
+.menu-list-item {
+cursor: pointer;
+text-decoration: none;
+color: white
+}
+
+.menu-list-item:hover {
+font-weight: bold;
+}
+
+.logo-wrapper img {
+height: 60px;
+width: 60px;
+cursor: pointer;
+
+}
+
+.container {
+display: flex;
+align-items: center;
+justify-content: center;
+max-width: 1200px;
+margin: 50px auto;
+padding: 0 20px;
+}
+
+.text-box {
+width: 50%;
+padding-right: 50px;
+}
+
+.text-box h2 {
+font-size: 48px;
+font-weight: bold;
+text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.5);
+}
+
+.image {
+width: 50%;
+max-width: 400px;
+height: auto;
+}
+
+.copy-box {
+background-color: #5071a5;
+padding: 20px;
+border-radius: 25px;
+display: flex;
+align-items: center;
+justify-content: center;
+max-width: 600px;
+margin: 0 auto 50px;
+}
+
+.copy-box .text {
+flex-grow: 1;
+text-align: center;
+font-weight: bold;
+}
+
+.copy-btn {
+background-color: #ff6b00;
+color: white;
+border: none;
+padding: 5px 10px;
+border-radius: 5px;
+margin-left: 10px;
+cursor: pointer;
+}
+
+.features {
+background-color: #1b273a;
+color: white;
+padding: 50px 20px;
+text-align: center;
+}
+
+.features h2 {
+margin-bottom: 50px;
+}
+
+.feature-content {
+display: flex;
+align-items: center;
+max-width: 1200px;
+margin: 0 auto;
+}
+
+.feature-image {
+width: 300px;
+margin-right: 50px;
+}
+
+.feature-content p {
+text-align: left;
+}
+
+.roadmap,
+.team {
+padding: 50px 20px;
+text-align: center;
+}
+
+.roadmap ul {
+list-style: none;
+padding: 0;
+}
+
+.roadmap ul li {
+margin: 10px 0;
+font-size: 1.2em;
+}
+/*!-- tokenomics start --*/
+.Tokenomics {
+    background-color: #1b273a;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .Tokenomics h2 {
+    margin-bottom: 30px;
+  }
+
+  .Tokenomics-content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .Tokenomics-box {
+    background-color: #2c3a50;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    margin: 20px;
+    text-align: center;
+  }
+
+  .Tokenomics-box h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .Tokenomics-box p {
+    font-size: 14px;
+  }
+
+/*!-- tokenomics finsh --*/
+
+
+
+
+footer {
+background-color: #222;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+footer a {
+color: #00bcd4;
+text-decoration: none;
+}
+
+@media (max-width: 768px) {
+.navbar-wrapper {
+  padding: 0 10px;
+}
+
+.menu-list {
+  column-gap: 20px;
+}
+
+.container {
+  flex-direction: column;
+  margin: 30px auto;
+}
+
+.text-box {
+  width: 100%;
+  padding-right: 0;
+  text-align: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 300px;
+  margin-top: 30px;
+}
+
+.copy-box {
+  margin: 0 auto 30px;
+  
+}
+
+.feature-content {
+  flex-direction: column;
+}
+
+.feature-image {
+  margin-right: 0;
+  margin-bottom: 30px;
+}
+
+.member {
+  width: 45%;
+}
+
+}
+.img{
+    opacity: 1;
+}
+.img:hover{
+    opacity: 0,7;
+}

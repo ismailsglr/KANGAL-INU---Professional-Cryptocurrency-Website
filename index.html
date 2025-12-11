@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KANGAL INU - The next big meme coin on Solana. Join the revolution!" />
+  <title>KANGAL INU | Solana's Premier Meme Coin</title>
+  <link rel="icon" type="image/jpeg" href="img/logo.jpg" />
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="img/logo.jpg" />
+  <link rel="icon" type="image/jpeg" sizes="16x16" href="img/logo.jpg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/logo.jpg" />
+  <link rel="shortcut icon" href="img/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background Canvas -->
+  <canvas id="particleCanvas"></canvas>
+  
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-wrapper">
+      <div class="logo-wrapper">
+        <img src="img/logo.jpg" alt="KANGAL INU Logo" class="logo-img" />
+        <span class="logo-text">KANGAL INU</span>
+      </div>
+      <div class="menu-container">
+        <ul class="menu-list">
+          <li class="menu-list-item"><a href="#story">Story</a></li>
+          <li class="menu-list-item"><a href="#how-to-buy">How To Buy</a></li>
+          <li class="menu-list-item"><a href="#tokenomics">Tokenomics</a></li>
+          <li class="menu-list-item"><a href="#roadmap">Roadmap</a></li>
+          <li class="menu-list-item social-link">
+            <a href="https://t.me/kangalinu" target="_blank" rel="noopener noreferrer" class="social-btn telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.17 1.816-.906 6.506-1.284 8.625-.161.896-.478 1.195-.785 1.224-.68.058-1.195-.45-1.852-.882-1.03-.69-1.612-1.119-2.612-1.793-1.13-.765-.398-1.186.247-1.872.169-.18 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.14-.041-.2-.025c-.085.017-1.42.885-4.01 2.601-.38.26-.724.388-1.033.382-.344-.007-.999-.193-1.488-.352-.6-.194-1.077-.297-1.035-.627.022-.178.27-.36.744-.548 2.921-1.182 4.863-1.963 5.827-2.357 2.772-1.136 3.345-1.334 3.72-1.345.084-.002.27-.02.391.12.096.11.123.254.135.352.012.099.026.325.014.5z"/>
+              </svg>
+            </a>
+          </li>
+          <li class="menu-list-item social-link">
+            <a href="https://twitter.com/kangalinu" target="_blank" rel="noopener noreferrer" class="social-btn twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="badge">🚀 Welcome to the Future</div>
+        <h1 class="hero-title">
+          <span class="gradient-text">$KANGAL INU</span>
+        </h1>
+        <p class="hero-subtitle">
+          Solana's most powerful meme coin. Ready to steal hearts and dominate the memeseason. 
+          Join the community and help send $KANGAL to billions.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="scrollToBuy()">
+            <span>Buy Now</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <button class="btn btn-secondary" onclick="scrollToStory()">
+            <span>Learn More</span>
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-value">1000+</div>
+            <div class="stat-label">Holders</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">$500K+</div>
+            <div class="stat-label">Market Cap</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">24/7</div>
+            <div class="stat-label">Active</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-wrapper">
+          <img src="img/logo.jpg" alt="KANGAL INU" class="hero-img" />
+          <div class="glow-effect"></div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Contract Address Box -->
+    <div class="contract-box">
+      <div class="contract-label">Contract Address</div>
+      <div class="contract-content">
+        <code class="contract-address" id="contractAddress">7bdPwwy7qbvzgjzR5fr5dQK3nohZ96HB5Ey8Jyaypump</code>
+        <button class="copy-btn" onclick="copyContract()" aria-label="Copy contract address">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Copy</span>
+        </button>
+      </div>
+      <div class="copy-success" id="copySuccess">✓ Copied to clipboard!</div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section id="story" class="story-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">About</span>
+        <h2 class="section-title">The Story of <span class="gradient-text">KANGAL INU</span></h2>
+      </div>
+      <div class="story-content">
+        <div class="story-image">
+          <img src="img/logo.jpg" alt="Kangal Dog" />
+          <div class="story-image-overlay"></div>
+        </div>
+        <div class="story-text">
+          <p class="lead-text">
+            The Sivas Kangal is a magnificent breed of livestock guardian dog originating from the Sivas province of Turkey.
+          </p>
+          <p>
+            These majestic canines are renowned for their immense size, impressive strength, and unwavering loyalty. With their thick, cream-colored coats and distinctive black masks, Kangals possess a striking and regal appearance that commands respect.
+          </p>
+          <p>
+            Beyond their imposing stature, these dogs are intelligent, courageous, and fiercely protective of their flocks and families. Revered for their exceptional guarding abilities, Kangals have long been trusted companions of shepherds, safeguarding valuable livestock against predators with their sheer size and fearless nature.
+          </p>
+          <p class="highlight-text">
+            The Sivas Kangal is truly a breed of remarkable character, embodying the rugged spirit and resilience of the Anatolian heartland from which it hails.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How To Buy Section -->
+  <section id="how-to-buy" class="how-to-buy-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Get Started</span>
+        <h2 class="section-title">How To <span class="gradient-text">Buy $KANGAL</span></h2>
+        <p class="section-subtitle">Follow these simple steps to join the KANGAL community</p>
+      </div>
+      
+      <!-- Progress Indicator -->
+      <div class="steps-progress">
+        <div class="progress-line"></div>
+        <div class="progress-dots">
+          <div class="progress-dot active" data-step="1"></div>
+          <div class="progress-dot" data-step="2"></div>
+          <div class="progress-dot" data-step="3"></div>
+          <div class="progress-dot" data-step="4"></div>
+        </div>
+      </div>
+
+      <div class="steps-container">
+        <div class="step-card" data-step="1">
+          <div class="step-card-inner">
+            <div class="step-header">
+              <div class="step-number-wrapper">
+                <span class="step-number">01</span>
+                <div class="step-number-bg"></div>
+              </div>
+              <div class="step-icon-wrapper">
+                <svg class="step-icon" viewBox="0 0 64 64" fill="none">
+                  <defs>
+                    <linearGradient id="walletGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="8" y="16" width="48" height="36" rx="4" fill="url(#walletGradient1)" opacity="0.2"/>
+                  <rect x="8" y="16" width="48" height="36" rx="4" stroke="url(#walletGradient1)" stroke-width="2.5"/>
+                  <rect x="12" y="20" width="40" height="28" rx="2" fill="url(#walletGradient1)" opacity="0.1"/>
+                  <circle cx="44" cy="34" r="6" fill="url(#walletGradient1)"/>
+                  <path d="M40 34 L44 34" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                  <rect x="16" y="28" width="20" height="12" rx="2" fill="url(#walletGradient1)" opacity="0.3"/>
+                </svg>
+                <div class="step-icon-glow"></div>
+              </div>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Get a Wallet</h3>
+              <p class="step-description">Download Phantom or Solflare wallet and create your account. These are the most trusted wallets for Solana.</p>
+              <div class="step-links">
+                <a href="https://phantom.app" target="_blank" rel="noopener noreferrer" class="step-link">
+                  <span>Phantom</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <a href="https://solflare.com" target="_blank" rel="noopener noreferrer" class="step-link">
+                  <span>Solflare</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="step-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-card" data-step="2">
+          <div class="step-card-inner">
+            <div class="step-header">
+              <div class="step-number-wrapper">
+                <span class="step-number">02</span>
+                <div class="step-number-bg"></div>
+              </div>
+              <div class="step-icon-wrapper">
+                <svg class="step-icon" viewBox="0 0 64 64" fill="none">
+                  <defs>
+                    <linearGradient id="solGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="32" cy="32" r="24" fill="url(#solGradient2)" opacity="0.2"/>
+                  <circle cx="32" cy="32" r="24" stroke="url(#solGradient2)" stroke-width="2.5"/>
+                  <circle cx="32" cy="32" r="18" fill="url(#solGradient2)" opacity="0.3"/>
+                  <circle cx="32" cy="32" r="12" fill="url(#solGradient2)"/>
+                  <path d="M32 20 L38 32 L32 44 L26 32 Z" fill="white" opacity="0.9"/>
+                  <circle cx="32" cy="32" r="6" fill="url(#solGradient2)"/>
+                </svg>
+                <div class="step-icon-glow"></div>
+              </div>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Get SOL</h3>
+              <p class="step-description">Purchase SOL from an exchange like Binance, Coinbase, or Kraken and send it to your wallet address.</p>
+              <div class="step-links">
+                <a href="https://www.binance.com" target="_blank" rel="noopener noreferrer" class="step-link">
+                  <span>Buy SOL</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="step-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-card" data-step="3">
+          <div class="step-card-inner">
+            <div class="step-header">
+              <div class="step-number-wrapper">
+                <span class="step-number">03</span>
+                <div class="step-number-bg"></div>
+              </div>
+              <div class="step-icon-wrapper">
+                <svg class="step-icon" viewBox="0 0 64 64" fill="none">
+                  <defs>
+                    <linearGradient id="connectGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="8" y="20" width="20" height="24" rx="3" fill="url(#connectGradient3)" opacity="0.2"/>
+                  <rect x="8" y="20" width="20" height="24" rx="3" stroke="url(#connectGradient3)" stroke-width="2.5"/>
+                  <rect x="36" y="20" width="20" height="24" rx="3" fill="url(#connectGradient3)" opacity="0.2"/>
+                  <rect x="36" y="20" width="20" height="24" rx="3" stroke="url(#connectGradient3)" stroke-width="2.5"/>
+                  <path d="M28 32 L36 32" stroke="url(#connectGradient3)" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="18" cy="32" r="4" fill="url(#connectGradient3)"/>
+                  <circle cx="46" cy="32" r="4" fill="url(#connectGradient3)"/>
+                  <path d="M14 28 L14 36 M22 28 L22 36" stroke="url(#connectGradient3)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M42 28 L42 36 M50 28 L50 36" stroke="url(#connectGradient3)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <div class="step-icon-glow"></div>
+              </div>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Connect Wallet</h3>
+              <p class="step-description">Connect your wallet to a DEX like Jupiter or Raydium. Click "Connect Wallet" and select your wallet.</p>
+              <div class="step-links">
+                <a href="https://jup.ag" target="_blank" rel="noopener noreferrer" class="step-link">
+                  <span>Jupiter</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <a href="https://raydium.io" target="_blank" rel="noopener noreferrer" class="step-link">
+                  <span>Raydium</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="step-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-card" data-step="4">
+          <div class="step-card-inner">
+            <div class="step-header">
+              <div class="step-number-wrapper">
+                <span class="step-number">04</span>
+                <div class="step-number-bg"></div>
+              </div>
+              <div class="step-icon-wrapper">
+                <svg class="step-icon" viewBox="0 0 64 64" fill="none">
+                  <defs>
+                    <linearGradient id="swapGradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#ff6b00;stop-opacity:1" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="32" cy="32" r="24" fill="url(#swapGradient4)" opacity="0.15"/>
+                  <path d="M20 24 L32 16 L44 24" stroke="url(#swapGradient4)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                  <path d="M20 40 L32 48 L44 40" stroke="url(#swapGradient4)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                  <circle cx="20" cy="24" r="6" fill="url(#swapGradient4)"/>
+                  <circle cx="44" cy="40" r="6" fill="url(#swapGradient4)"/>
+                  <path d="M32 20 L32 44" stroke="url(#swapGradient4)" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="32" cy="32" r="4" fill="url(#swapGradient4)"/>
+                  <path d="M16 24 L16 20 M48 40 L48 44" stroke="url(#swapGradient4)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <div class="step-icon-glow"></div>
+              </div>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Swap & Hold</h3>
+              <p class="step-description">Swap SOL for $KANGAL using the contract address above. Set slippage to 1-5% and confirm the transaction.</p>
+              <div class="step-links">
+                <button class="step-link step-link-btn" onclick="copyContract()">
+                  <span>Copy Contract</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tokenomics Section -->
+  <section id="tokenomics" class="tokenomics-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Economics</span>
+        <h2 class="section-title"><span class="gradient-text">Tokenomics</span></h2>
+      </div>
+      <div class="tokenomics-grid">
+        <div class="tokenomics-card" data-tokenomics="supply">
+          <div class="tokenomics-card-inner">
+            <div class="tokenomics-icon-wrapper">
+              <svg class="tokenomics-icon" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="supplyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <rect x="8" y="40" width="12" height="16" rx="2" fill="url(#supplyGradient)"/>
+                <rect x="24" y="32" width="12" height="24" rx="2" fill="url(#supplyGradient)" opacity="0.8"/>
+                <rect x="40" y="24" width="12" height="32" rx="2" fill="url(#supplyGradient)" opacity="0.6"/>
+                <line x1="8" y1="20" x2="56" y2="20" stroke="url(#supplyGradient)" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="32" cy="12" r="4" fill="url(#supplyGradient)"/>
+              </svg>
+              <div class="tokenomics-icon-glow"></div>
+            </div>
+            <div class="tokenomics-content">
+              <h3 class="tokenomics-title">Total Supply</h3>
+              <div class="tokenomics-value">1,000,000,000</div>
+              <p class="tokenomics-description">$KANGAL tokens</p>
+              <div class="tokenomics-progress">
+                <div class="tokenomics-progress-bar" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tokenomics-card" data-tokenomics="burned">
+          <div class="tokenomics-card-inner">
+            <div class="tokenomics-icon-wrapper">
+              <svg class="tokenomics-icon" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="burnedGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#ff6b00;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <path d="M32 8 L28 20 L16 22 L24 30 L22 42 L32 36 L42 42 L40 30 L48 22 L36 20 Z" fill="url(#burnedGradient)" opacity="0.3"/>
+                <path d="M32 12 L30 20 L24 21 L28 26 L26 34 L32 30 L38 34 L36 26 L40 21 L34 20 Z" fill="url(#burnedGradient)"/>
+                <circle cx="32" cy="28" r="3" fill="url(#burnedGradient)"/>
+                <path d="M20 48 Q32 44 44 48" stroke="url(#burnedGradient)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M24 52 Q32 50 40 52" stroke="url(#burnedGradient)" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+              <div class="tokenomics-icon-glow"></div>
+            </div>
+            <div class="tokenomics-content">
+              <h3 class="tokenomics-title">Burned</h3>
+              <div class="tokenomics-value">50%</div>
+              <p class="tokenomics-description">Permanently removed</p>
+              <div class="tokenomics-progress">
+                <div class="tokenomics-progress-bar" style="width: 50%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tokenomics-card" data-tokenomics="liquidity">
+          <div class="tokenomics-card-inner">
+            <div class="tokenomics-icon-wrapper">
+              <svg class="tokenomics-icon" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="liquidityGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <path d="M32 8 L40 20 L32 32 L24 20 Z" fill="url(#liquidityGradient)" opacity="0.3"/>
+                <path d="M32 16 L36 24 L32 28 L28 24 Z" fill="url(#liquidityGradient)"/>
+                <rect x="20" y="36" width="24" height="20" rx="3" fill="url(#liquidityGradient)" opacity="0.2"/>
+                <rect x="20" y="36" width="24" height="20" rx="3" stroke="url(#liquidityGradient)" stroke-width="2.5"/>
+                <path d="M26 42 L30 46 L38 38" stroke="url(#liquidityGradient)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+              <div class="tokenomics-icon-glow"></div>
+            </div>
+            <div class="tokenomics-content">
+              <h3 class="tokenomics-title">Liquidity</h3>
+              <div class="tokenomics-value">40%</div>
+              <p class="tokenomics-description">Locked forever</p>
+              <div class="tokenomics-progress">
+                <div class="tokenomics-progress-bar" style="width: 40%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tokenomics-card" data-tokenomics="airdrop">
+          <div class="tokenomics-card-inner">
+            <div class="tokenomics-icon-wrapper">
+              <svg class="tokenomics-icon" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="airdropGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <path d="M32 12 L28 20 L20 22 L24 30 L22 38 L32 34 L42 38 L40 30 L44 22 L36 20 Z" fill="url(#airdropGradient)" opacity="0.3"/>
+                <path d="M32 16 L30 22 L26 23 L28 28 L27 34 L32 31 L37 34 L36 28 L38 23 L34 22 Z" fill="url(#airdropGradient)"/>
+                <circle cx="32" cy="26" r="2" fill="white"/>
+                <path d="M20 44 Q32 40 44 44" stroke="url(#airdropGradient)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M24 48 Q32 46 40 48" stroke="url(#airdropGradient)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <circle cx="16" cy="46" r="2" fill="url(#airdropGradient)"/>
+                <circle cx="48" cy="46" r="2" fill="url(#airdropGradient)"/>
+              </svg>
+              <div class="tokenomics-icon-glow"></div>
+            </div>
+            <div class="tokenomics-content">
+              <h3 class="tokenomics-title">Airdrop</h3>
+              <div class="tokenomics-value">10%</div>
+              <p class="tokenomics-description">Community rewards</p>
+              <div class="tokenomics-progress">
+                <div class="tokenomics-progress-bar" style="width: 10%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap Section -->
+  <section id="roadmap" class="roadmap-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Journey</span>
+        <h2 class="section-title">Our <span class="gradient-text">Roadmap</span></h2>
+      </div>
+      <div class="roadmap-timeline">
+        <div class="timeline-item" data-quarter="q1">
+          <div class="timeline-marker">
+            <div class="timeline-marker-inner"></div>
+            <svg class="timeline-icon" viewBox="0 0 64 64" fill="none">
+              <defs>
+                <linearGradient id="q1Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <circle cx="32" cy="32" r="24" fill="url(#q1Gradient)" opacity="0.2"/>
+              <path d="M32 16 L32 32 L44 32" stroke="url(#q1Gradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <circle cx="32" cy="32" r="4" fill="url(#q1Gradient)"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-quarter">Q1 2024</div>
+            <h3 class="timeline-title">Launch & Airdrop</h3>
+            <p class="timeline-description">Official launch on Solana, community airdrop, and initial marketing campaign</p>
+            <div class="timeline-features">
+              <span class="timeline-feature">🚀 Launch</span>
+              <span class="timeline-feature">🎁 Airdrop</span>
+              <span class="timeline-feature">📢 Marketing</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-quarter="q2">
+          <div class="timeline-marker">
+            <div class="timeline-marker-inner"></div>
+            <svg class="timeline-icon" viewBox="0 0 64 64" fill="none">
+              <defs>
+                <linearGradient id="q2Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <rect x="16" y="20" width="32" height="24" rx="4" fill="url(#q2Gradient)" opacity="0.2"/>
+              <rect x="16" y="20" width="32" height="24" rx="4" stroke="url(#q2Gradient)" stroke-width="2.5"/>
+              <path d="M24 28 L32 36 L40 28" stroke="url(#q2Gradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-quarter">Q2 2024</div>
+            <h3 class="timeline-title">Exchange Listings</h3>
+            <p class="timeline-description">Listings on major DEXs and CEXs, increased liquidity, and partnerships</p>
+            <div class="timeline-features">
+              <span class="timeline-feature">💱 DEX Listings</span>
+              <span class="timeline-feature">🏦 CEX Listings</span>
+              <span class="timeline-feature">🤝 Partnerships</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-quarter="q3">
+          <div class="timeline-marker">
+            <div class="timeline-marker-inner"></div>
+            <svg class="timeline-icon" viewBox="0 0 64 64" fill="none">
+              <defs>
+                <linearGradient id="q3Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <path d="M32 12 L40 20 L32 28 L24 20 Z" fill="url(#q3Gradient)" opacity="0.3"/>
+              <path d="M32 20 L36 24 L32 26 L28 24 Z" fill="url(#q3Gradient)"/>
+              <circle cx="32" cy="36" r="8" fill="url(#q3Gradient)" opacity="0.2"/>
+              <circle cx="32" cy="36" r="8" stroke="url(#q3Gradient)" stroke-width="2.5"/>
+              <path d="M28 36 L32 40 L36 36" stroke="url(#q3Gradient)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-quarter">Q3 2024</div>
+            <h3 class="timeline-title">Loyalty Rewards Program</h3>
+            <p class="timeline-description">Staking rewards, NFT collection launch, and exclusive holder benefits</p>
+            <div class="timeline-features">
+              <span class="timeline-feature">💰 Staking</span>
+              <span class="timeline-feature">🖼️ NFTs</span>
+              <span class="timeline-feature">⭐ Benefits</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-quarter="q4">
+          <div class="timeline-marker">
+            <div class="timeline-marker-inner"></div>
+            <svg class="timeline-icon" viewBox="0 0 64 64" fill="none">
+              <defs>
+                <linearGradient id="q4Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#ff6b00;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <circle cx="32" cy="32" r="20" fill="url(#q4Gradient)" opacity="0.2"/>
+              <circle cx="32" cy="32" r="20" stroke="url(#q4Gradient)" stroke-width="2.5"/>
+              <path d="M32 16 L36 24 L44 26 L38 32 L40 40 L32 36 L24 40 L26 32 L20 26 L28 24 Z" fill="url(#q4Gradient)"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-quarter">Q4 2024</div>
+            <h3 class="timeline-title">Global Marketing</h3>
+            <p class="timeline-description">Worldwide campaigns, influencer partnerships, and community expansion</p>
+            <div class="timeline-features">
+              <span class="timeline-feature">🌍 Global</span>
+              <span class="timeline-feature">👥 Influencers</span>
+              <span class="timeline-feature">📈 Growth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="team-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Pack</span>
+        <h2 class="section-title">Meet The <span class="gradient-text">Team</span></h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card" data-team="alpha">
+          <div class="team-card-inner">
+            <div class="team-image-wrapper">
+              <div class="team-image-bg"></div>
+              <img src="img/logo.jpg" alt="Kangal Alpha" />
+              <div class="team-overlay">
+                <div class="team-social">
+                  <a href="#" class="team-social-link" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                    </svg>
+                  </a>
+                  <a href="#" class="team-social-link" aria-label="Telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.17 1.816-.906 6.506-1.284 8.625-.161.896-.478 1.195-.785 1.224-.68.058-1.195-.45-1.852-.882-1.03-.69-1.612-1.119-2.612-1.793-1.13-.765-.398-1.186.247-1.872.169-.18 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.14-.041-.2-.025c-.085.017-1.42.885-4.01 2.601-.38.26-.724.388-1.033.382-.344-.007-.999-.193-1.488-.352-.6-.194-1.077-.297-1.035-.627.022-.178.27-.36.744-.548 2.921-1.182 4.863-1.963 5.827-2.357 2.772-1.136 3.345-1.334 3.72-1.345.084-.002.27-.02.391.12.096.11.123.254.135.352.012.099.026.325.014.5z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Kangal Alpha</h3>
+              <p class="team-role">Founder & CEO</p>
+              <div class="team-badge">Leader</div>
+            </div>
+          </div>
+        </div>
+        <div class="team-card" data-team="beta">
+          <div class="team-card-inner">
+            <div class="team-image-wrapper">
+              <div class="team-image-bg"></div>
+              <img src="img/logo2.jpg" alt="Kangal Beta" />
+              <div class="team-overlay">
+                <div class="team-social">
+                  <a href="#" class="team-social-link" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                    </svg>
+                  </a>
+                  <a href="#" class="team-social-link" aria-label="Telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.17 1.816-.906 6.506-1.284 8.625-.161.896-.478 1.195-.785 1.224-.68.058-1.195-.45-1.852-.882-1.03-.69-1.612-1.119-2.612-1.793-1.13-.765-.398-1.186.247-1.872.169-.18 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.14-.041-.2-.025c-.085.017-1.42.885-4.01 2.601-.38.26-.724.388-1.033.382-.344-.007-.999-.193-1.488-.352-.6-.194-1.077-.297-1.035-.627.022-.178.27-.36.744-.548 2.921-1.182 4.863-1.963 5.827-2.357 2.772-1.136 3.345-1.334 3.72-1.345.084-.002.27-.02.391.12.096.11.123.254.135.352.012.099.026.325.014.5z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Kangal Beta</h3>
+              <p class="team-role">CTO & Developer</p>
+              <div class="team-badge">Tech</div>
+            </div>
+          </div>
+        </div>
+        <div class="team-card" data-team="gamma">
+          <div class="team-card-inner">
+            <div class="team-image-wrapper">
+              <div class="team-image-bg"></div>
+              <img src="img/logo.jpg" alt="Kangal Gamma" />
+              <div class="team-overlay">
+                <div class="team-social">
+                  <a href="#" class="team-social-link" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                    </svg>
+                  </a>
+                  <a href="#" class="team-social-link" aria-label="Telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.17 1.816-.906 6.506-1.284 8.625-.161.896-.478 1.195-.785 1.224-.68.058-1.195-.45-1.852-.882-1.03-.69-1.612-1.119-2.612-1.793-1.13-.765-.398-1.186.247-1.872.169-.18 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.14-.041-.2-.025c-.085.017-1.42.885-4.01 2.601-.38.26-.724.388-1.033.382-.344-.007-.999-.193-1.488-.352-.6-.194-1.077-.297-1.035-.627.022-.178.27-.36.744-.548 2.921-1.182 4.863-1.963 5.827-2.357 2.772-1.136 3.345-1.334 3.72-1.345.084-.002.27-.02.391.12.096.11.123.254.135.352.012.099.026.325.014.5z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Kangal Gamma</h3>
+              <p class="team-role">Marketing Lead</p>
+              <div class="team-badge">Growth</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="img/logo.jpg" alt="KANGAL INU" class="footer-logo" />
+          <h3 class="footer-title">KANGAL INU</h3>
+          <p class="footer-description">The most powerful meme coin on Solana</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-list">
+              <li><a href="#story">Story</a></li>
+              <li><a href="#how-to-buy">How To Buy</a></li>
+              <li><a href="#tokenomics">Tokenomics</a></li>
+              <li><a href="#roadmap">Roadmap</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">Community</h4>
+            <ul class="footer-list">
+              <li><a href="https://twitter.com/kangalinu" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+              <li><a href="https://t.me/kangalinu" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+              <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Kangal Inu. All rights reserved.</p>
+        <p class="footer-disclaimer">This is not financial advice. Please do your own research.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
